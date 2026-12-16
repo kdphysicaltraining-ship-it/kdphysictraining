@@ -1,7 +1,7 @@
-// Isi dengan data proyek Supabase Anda (Project Settings > API).
-// Kunci "anon" memang publik; keamanan data dijaga oleh Row Level Security di database.
-// JANGAN pernah menaruh kunci "service_role" di sini.
-window.__BINJAS_CONFIG__ = {
-  supabaseUrl: 'https://YOUR-PROJECT.supabase.co',
-  supabaseAnonKey: 'YOUR-ANON-KEY',
-}
+// Isi dari Supabase: Project Settings → API. Kunci anon/publishable AMAN dipublikasikan
+// (keamanan dijaga oleh RLS di supabase/schema.sql). JANGAN pernah memakai service_role key di sini.
+// Kosongkan kedua nilai untuk mode lokal (data hanya di peramban).
+window.APP_CONFIG = {
+  supabaseUrl: "",   // contoh: "https://lwzknyoeeavhqsaudgbc.supabase.co"
+  supabaseKey: ""    // anon / "sb_publishable_gMP48IAj4Tuxf648MaiUxg_GMyw0h-n"
+};
